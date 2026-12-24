@@ -1,5 +1,5 @@
-const CACHE = 'vocab-v1-1';
-const FILES = ['./','./index.html','./style.css','./app.js','./words.js','./manifest.webmanifest','./icon.svg'];
+const CACHE = 'vocab-v1-2';
+const FILES = ['./','./index.html','./style.css','./app.js','./words.js','./words2.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(FILES.map(f => c.add(new Request(f, {cache:'reload'})).catch(() => {})))).then(() => self.skipWaiting()));
 });
