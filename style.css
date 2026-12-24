@@ -43,3 +43,7 @@ input,select,textarea{width:100%;background:var(--card2);border:1px solid rgba(2
 .rec button{flex:1}
 .mic{background:var(--card2)!important;color:var(--tx)!important;border:1px solid rgba(255,255,255,.12)!important}
 .mic.on{background:var(--del)!important;color:#fff!important}
+
+.btn[disabled],.btn.off{opacity:.42;filter:grayscale(.4);cursor:default}
+
+.btn[disabled],.btn[disabled]:hover,.btn.off{opacity:.4!important;filter:grayscale(.6);cursor:not-allowed!important;pointer-events:none}
